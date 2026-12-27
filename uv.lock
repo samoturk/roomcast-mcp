@@ -1789,7 +1789,7 @@ wheels = [
 
 [[package]]
 name = "soco"
-version = "0.32.5"
+version = "0.33.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -1798,9 +1798,9 @@ dependencies = [
     { name = "requests" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/93/77/21c991844a97a8e37dd79d535841443844e9af09d29e4186ddd6f023fab5/soco-0.32.5.tar.gz", hash = "sha256:acc2ab3e558b43d7db15a9de41d8d86153f662d1507b2f18e9f23c4e99db96ec", size = 780172, upload-time = "2026-11-25T08:59:12.298Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/c2/197d3b99fc535617071dd10af03ec24433e7a7512325142eb72931a1be9a/soco-0.33.2.tar.gz", hash = "sha256:f267d0ffdb0abde3666769e5c1f1b51e05f4b454ab2030e3953968de99c3d5ef", size = 801084, upload-time = "2026-12-23T11:16:01.803Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/7c/024d336ab9f35d9946d4cf6a925b4e2ae294c2f0590f63117edda99b4cb8/soco-0.32.5-py3-none-any.whl", hash = "sha256:e935f248c96af6558c03863a15804ae390e5764d6b22fed96d6dd7cddbf71f1d", size = 175081, upload-time = "2026-11-25T08:59:10.811Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/44/b15735b53b8b295b22c2b71f4019de44143355651b554bf2c995d77f01fa/soco-0.33.2-py3-none-any.whl", hash = "sha256:37056fd8e8ea9517231adefdf7f6410d9135d43d2a2c543eda8276168291245e", size = 183214, upload-time = "2026-12-23T11:15:59.997Z" },
 ]
 
 [[package]]
